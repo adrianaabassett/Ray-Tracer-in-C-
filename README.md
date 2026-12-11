@@ -111,19 +111,19 @@ Every component in the renderer is organized into modular C++17 headers:
 
 This project was built incrementally over the past several months following the *Ray Tracing in One Weekend* curriculum (<https://raytracing.github.io/>):
 
-* **Month 1 — Foundations & Core Ray Casting (*Ray Tracing in One Weekend*, Chapters 1–6)**
+* **Aug and Sept 2026 — Foundations & Core Ray Casting (*Ray Tracing in One Weekend*, Chapters 1–6)**
   * Set up the CMake C++17 build pipeline and replaced PPM text output with `stb_image_write.h` for direct PNG export.
   * Implemented `vec3.h`, `color.h`, and `ray.h` to generate a viewport camera and cast rays into a blue-to-white sky gradient.
   * Added analytic ray-sphere intersection, surface-normal visualization, front/back face tracking, `interval.h`, and `hittable_list.h` for multi-object scenes.
-* **Month 2 — Materials, Path Tracing & Camera Optics (*Ray Tracing in One Weekend*, Chapters 7–14)**
+* **Oct 2026 — Materials, Path Tracing & Camera Optics (*Ray Tracing in One Weekend*, Chapters 7–14)**
   * Refactored rendering into `camera.h` and implemented jittered multi-sample anti-aliasing.
   * Built the recursive Monte Carlo path tracer with Lambertian diffuse scattering, shadow-acne filtering, and gamma-2 color correction.
   * Added `material.h` with fuzzy `metal` reflections and `dielectric` glass refraction (Snell's Law + Schlick's approximation), followed by a movable thin-lens camera (`vfov`, `lookfrom`, `lookat`, and `defocus_angle` depth of field) to complete the Book 1 cover scene.
-* **Month 3 — Acceleration, Textures, Lights & Volumes (*Ray Tracing: The Next Week*, Chapters 1–10)**
+* **Nov 2026 — Acceleration, Textures, Lights & Volumes (*Ray Tracing: The Next Week*, Chapters 1–10)**
   * Added ray timestamps for motion blur and implemented `aabb.h` + `bvh.h` Bounding Volume Hierarchies to accelerate complex scenes.
   * Built procedural 3D checker textures, Perlin noise turbulence (`perlin.h`), and image texture mapping (`rtw_stb_image.h`).
   * Implemented `quad.h` parallelograms, 6-sided boxes, emissive `diffuse_light` materials, `translate` / `rotate_y` instance wrappers, and `constant_medium.h` volumetric fog/smoke for Cornell Box and final scenes.
-* **Month 4 — Interactive Win32 Viewport & Real-Time Camera Controls**
+* **Dec 2026 — Interactive Win32 Viewport & Real-Time Camera Controls**
   * Extended `camera.h` with `render_to_buffer()` and built a native Win32 window loop in `main.cc` using `StretchDIBits`.
   * Added `WASD` + `QE` spatial movement, arrow-key camera rotation, and `Enter`-key high-resolution PNG export.
 
